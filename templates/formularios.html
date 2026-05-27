@@ -1,0 +1,8 @@
+<form method="POST">
+	{% csrf_token %}
+	Dato:<input text="text" name="name">
+	<br>
+	<button type="submit">Enviar</button>
+</form>
+<h3>Informacion:</h3>
+<h3>{{data}}

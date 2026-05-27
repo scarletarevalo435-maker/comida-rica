@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title> Proyecto Digital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f0f2f5;
+            color: #94289e;
+        }
+
+        header {
+            background: linear-gradient(135deg, #d891c0, #e983e9);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* MENÚ A LA DERECHA CON FLEXBOX */
+        nav {
+            background-color: #7e0974;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: flex-end; /* Alineación a la derecha */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 35px;
+            font-weight: bold;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+        }
+
+        /* EFECTO DE FLECHA AL PASAR EL MOUSE */
+        nav a:hover {
+            color: #4FA3D1;
+        }
+
+        nav a:hover::before {
+            content: '➤ ';
+            margin-right: 8px;
+            font-size: 0.9em;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #d16ec4;
+            border-left: 5px solid #CFAE70;
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            padding: 25px;
+            text-align: center;
+            border-top: 4px solid #04080f;
+        }
+
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid #f0f2f5;
+        }
+
+        /* ESTILO PARA LOS DATOS DE SEGURIDAD */
+        .data-box {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-right: 4px solid #4FA3D1;
+        }
+
+        .data-box strong {
+            color: #ce9adb;
+        }
+
+        footer {
+            background-color: #bd8b9e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Conciencia Crítica y Seguridad Digital de los jovenes</h1>
+    <p>Tercero de Bachillerato Tecnico "A"</p>
+</header>
+
+<nav>
+    <a href="#estudiantes">Estudiantes</a>
+    <a href="#datos-seguridad">Datos de Seguridad</a>
+    <a href="#proyecto">Proyecto Técnico</a>
+</nav>
+
+<section id="estudiantes">
+    <h2>Perfil de los Estudiantes</h2>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Estudiante">
+            <h3>Nombre del Estudiante</h3>
+            <p>Bachillerato Técnico en Informática</p>
+            <small>Especialista en Redes y Seguridad</small>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Estudiante">
+            <h3>Nombre del Estudiante</h3>
+            <p>Bachillerato Técnico en Informática</p>
+            <small>Desarrollo de Software Ético</small>
+        </div>
+    </div>
+</section>
+
+<section id="datos-seguridad" style="background-color: #e9ecef; border-radius: 20px;">
+    <h2>Datos de Seguridad Digital</h2>
+    <p>Información técnica para un comportamiento digital responsable:</p>
+    
+    <div class="data-box">
+        <span>🛡️ <strong>Autenticación:</strong> Implementación de MFA (Multi-Factor) en cuentas institucionales.</span>
+        <span>100% Sugerido</span>
+    </div>
+    
+    <div class="data-box">
+        <span>🔍 <strong>Privacidad de Datos:</strong> Gestión de permisos en aplicaciones y redes sociales.</span>
+        <span>Prioridad Alta</span>
+    </div>
+
+    <div class="data-box">
+        <span>🚫 <strong>Ciberseguridad:</strong> Prevención de ataques de Phishing y Malware en el entorno escolar.</span>
+        <span>Protección Activa</span>
+    </div>
+</section>
+
+<section id="proyecto">
+    <h2>Nuestro Compromiso</h2>
+    <p>Como estudiantes de Tercero "A", lideramos iniciativas que promueven el uso crítico de la tecnología en la <strong>Unidad Educativa Juan XXIII</strong>, asegurando que cada compañero sea capaz de proteger su identidad digital.</p>
+</section>
+
+<footer>
+    <p>2025-2026 Colegio de Pita</p>
+</footer>
+
+</body>
+</html>
